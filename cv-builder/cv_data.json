@@ -1,0 +1,391 @@
+{
+  "education": [
+  {
+    "degree": "BSc IN ACCOUNTING AND FINANCIAL STRATEGIES",
+    "school": "Universidad Iberoamericana León",
+    "location": "León (GTO), Mexico",
+    "date": "APR 2022",
+    "bullets": [
+      "Conducted comparative research on data integrity and trust architectures across centralized systems and decentralized blockchain models.",
+      "Gained a strong foundation in evaluating internal controls, regulatory compliance, and audit readiness.",
+      "Built a clear understanding of corporate governance, statutory reporting frameworks, and quantitative risk management."
+    ]
+  },
+  {
+    "degree": "PROFESSIONAL MASTER’S IN INTELLIGENCE ANALYSIS",
+    "school": "LISA Institute - Universidad a Distancia de Madrid",
+    "location": "Madrid, Spain",
+    "date": "DEC 2025",
+    "bullets": [
+      "Authored a dissertation evaluating mitigation strategies against Initial Access Broker (IAB) TTPs within critical infrastructure in the European Union.",
+      "Applied OSINT and cyber intelligence techniques to spot emerging digital threats and vulnerabilities early.",
+      "Used proven analytical frameworks and source validation to conduct thorough threat assessments aligned with organizational goals."
+    ]
+  }            
+],
+  "certifications": [
+  {
+    "name": "Security+ (SY0-701)",
+    "issuer": "CompTIA",
+    "url": "https://www.credly.com/badges/43db8a1b-49aa-4045-8797-7509d4015a75/public_url",
+    "image": "CompTIA_SEC-PLUS.png",
+    "alt": "CompTIA Security+ Certification Badge"
+  },
+  {
+    "name": "Reinvention with Agentic AI",
+    "issuer": "Accenture",
+    "url": "https://www.credly.com/badges/d2ea9c7d-a59d-48b5-b82a-e8c44f55d914/public_url",
+    "image": "Accenture_Agentic-AI.png",
+    "alt": "Reivention with Agentic AI Certification"
+  },
+  {
+    "name": "Generative AI Leader",
+    "issuer": "Google Cloud",
+    "url": "https://www.credly.com/badges/65515048-37a3-4480-894f-5fd372588fa4/public_url",
+    "image": "Google-Cloud_GenAI-Leader.png",
+    "alt": "Google-Cloud_GenAI-Leader Certification"
+  },
+  {
+    "name": "Google Cybersecurity Professional Certificate V2",
+    "issuer": "Coursera",
+    "url": "https://www.credly.com/badges/93470ff6-da0a-4975-9327-acc14b54ff88/public_url",
+    "image": "Coursera_Google-Cybersecurity.png",
+    "alt": "Google Cybersecurity Professional Certificate V2"
+  },
+  {
+    "name": "Web Security Academy (Ongoing)",
+    "issuer": "PortSwigger",
+    "url": "https://portswigger.net/web-security",
+    "image": "PortSwigger_Logo.png",
+    "alt": "PortSwigger Web Security Academy Badge"
+  }
+],
+  "projects": [
+    {
+      "title": "Threat Intelligence & IAB Hybrid Threat Assessment",
+      "tags": [
+        "Threat Intelligence",
+        "Python",
+        "Bash",
+        "MITRE ATT&CK",
+        "Risk Assessment",
+        "Automation",
+        "Reporting"
+      ],
+      "description": "Automated Python and Bash ecosystem for gathering IOCs via the AlienVault OTX API, coupled with a strategic ACH/Diamond model analysis on Initial Access Broker (IAB) threats and IT/OT hybrid escalation risks in critical energy infrastructure (RTE).",
+      "url": "https://github.com/Ma771as/Cyber-Security/tree/main/IAB-Threat-Intelligence-Framework-2026",
+      "status": null,
+      "cli_summary": "Automated Python/Bash ecosystem using AlienVault OTX API paired with ACH/Diamond model threat analysis on Initial Access Brokers in energy infrastructure."
+    },
+    {
+      "title": "Terminal Style CLI CV",
+      "tags": [
+        "JavaScript",
+        "HTML5/CSS3",
+        "CLI",
+        "Secure Coding",
+        "Linux",
+        "Web Application"
+      ],
+      "description": "Designed and built a browser-based interactive terminal interface to showcase professional qualifications. Engineered custom command-parsing logic, dynamic visual feedback, and responsive retro-styled UI elements to deliver an engaging dual-mode portfolio experience.",
+      "url": "https://github.com/Ma771as/Cyber-Security/tree/main/IAB-Threat-Intelligence-Framework-2026",
+      "status": null,
+      "cli_summary": null
+    },
+    {
+      "title": "Relational Intelligence SQL Database",
+      "tags": [
+        "Threat Intelligence",
+        "SQL",
+        "Reporting",
+        "Incident Response",
+        "Database Design",
+        "Data Modeling",
+        "Data Analytics"
+      ],
+      "description": "An 8-table relational SQL database schema engineered to structure raw threat telemetry, evaluate source reliability, and map complex entity interactions. Optimized with custom views and indexes to accelerate analytical querying, predictive forecasting, and incident response workflows.",
+      "url": "https://github.com/Ma771as/Cyber-Security/tree/main/CS50-SQL-Intelligence",
+      "status": null,
+      "cli_summary": "8-table relational SQL database schema designed to structure raw threat telemetry, evaluate source reliability, and map entity interactions."
+    },
+    {
+      "title": "Web Security Academy & OWASP Labs",
+      "tags": [
+        "Burp Suite",
+        "OWASP TOP 10",
+        "SQLi",
+        "XSS",
+        "IDOR/ Access Control",
+        "Web App Security"
+      ],
+      "description": "Hands-on vulnerability exploitation and remediation practice via PortSwigger Web Security Academy. Focused on analyzing HTTP requests using Burp Suite, identifying server-side and client-side flaws, and writing practical exploit write-ups.",
+      "url": null,
+      "status": "PortSwigger Status: Apprentice",
+      "cli_summary": null
+    },
+    {
+      "title": "Web App Incident Response & SOC Triage",
+      "tags": [
+        "Incident Response",
+        "SOC Triage",
+        "Wireshark",
+        "Burp Suite",
+        "MITRE ATT&CK",
+        "NIST SP 800-53",
+        "Docker",
+        "GRC"
+      ],
+      "description": "Captured and analyzed Layer 3–7 network telemetry to perform full SOC incident triage on simulated Command Injection and SQL Injection web attacks. Mapped attack techniques to MITRE ATT&CK and defined concrete remediation strategies aligned with NIST SP 800-53 controls.",
+      "url": "https://github.com/Ma771as/Cyber-Security/tree/main/SOC-Web-Incident-Response",
+      "status": null,
+      "cli_summary": null
+    },
+    {
+      "title": "CSV Driven Gen AI Quiz Engine",
+      "tags": [
+        "Generative AI",
+        "Prompt Engineering",
+        "JavaScript",
+        "Web Development",
+        "Automation",
+        "Data Handling",
+        "Tooling"
+      ],
+      "description": "A lightweight client-side web application designed to simulate certification exams by parsing grounded CSV datasets. Built with vanilla JavaScript and Papa Parse, it includes a custom Prompt Engineering framework to generate structured, explanation-backed practice question sets using Generative AI. Created and used specifically to obtain the Google Cloud Generative AI Certification.",
+      "url": "https://github.com/Ma771as/Cyber-Security/tree/main/GenAI-Practice-Set",
+      "status": null,
+      "cli_summary": "Client-side vanilla JavaScript web app built to simulate certification exams by parsing grounded CSV datasets with prompt engineering frameworks."
+    },
+    {
+      "title": "Zero Trust Architecture & Security Roadmap",
+      "tags": [
+        "Zero Trust",
+        "Security Governance",
+        "Risk Assessment",
+        "GRC",
+        "Network Security",
+        "Identity Management",
+        "Compliance"
+      ],
+      "description": "A strategic implementation roadmap designed to transition legacy systems into a Zero Trust Architecture (ZTA). Covers tailored safeguards and prerequisite capabilities across all 5 core pillars: Identity, Device, Network, Application Workload, and Data, alongside foundational governance policies.",
+      "url": "https://github.com/Ma771as/Cyber-Security/blob/main/Zero_Trust_Road_Map_Project.pdf",
+      "status": null,
+      "cli_summary": null
+    },
+    {
+      "title": "Automated Project Starter Script",
+      "tags": [
+        "Bash",
+        "Linux",
+        "Scripting",
+        "Automation",
+        "Workflow Optimization",
+        "Tooling",
+        "Technical Documentation"
+      ],
+      "description": "A lightweight Bash automation utility designed to bootstrap structured project environments instantly. Automates the generation of standardized directory hierarchies, initial documentation headers, and time-stamped research notes to streamline workflow organization and eliminate manual setup overhead.",
+      "url": "https://github.com/Ma771as/Cyber-Security/blob/main/Automation/bash-script/README_project-starter.md",
+      "status": null,
+      "cli_summary": "Bash automation utility designed to rapidly generate standardized directory hierarchies, initial documentation headers, and research notes."
+    },
+    {
+      "title": "Cryptographic Password Generator Utility",
+      "tags": [
+        "Bash",
+        "Linux",
+        "Scripting",
+        "Automation",
+        "Cryptography",
+        "Tooling",
+        "Technical Documentation"
+      ],
+      "description": "A lightweight Bash security utility leveraging OpenSSL to generate cryptographically secure, high-entropy passwords. Designed with customizable length logic and special character integration to mitigate credential guessing and brute-force risks in identity management workflows.",
+      "url": "https://github.com/Ma771as/Cyber-Security/blob/main/Automation/bash-script/README_pwdgenerator.md",
+      "status": null,
+      "cli_summary": "Bash security utility using OpenSSL to produce cryptographically secure, high-entropy passwords with custom length logic."
+    },
+    {
+      "title": "Dual-Boot Environment & System Hardening",
+      "tags": [
+        "Linux",
+        "System Hardening",
+        "Endpoint Security",
+        "Technical Documentation",
+        "Tooling",
+        "Network Security"
+      ],
+      "description": "Configured a multi-OS environment pairing Linux and Windows with full disk encryption, secure boot configuration, and tailored endpoint hardening policies to segregate development and security research workflows.",
+      "url": "https://github.com/Ma771as/Cyber-Security/blob/main/DualBoot_Windows11-Ubuntu_Setup.md",
+      "status": null,
+      "cli_summary": null
+    }
+  ],
+    "contacts": [
+    {
+      "url": "mailto:matiasnotarangelolee@gmail.com",
+      "title": "matiasnotarangelolee@gmail.com",
+      "name": "Email",
+      "icon": "📧",
+      "new_tab": false
+    },
+    {
+      "url": "https://wa.me/351911553956",
+      "title": "+351 911 553 956",
+      "name": "WhatsApp",
+      "icon": "💬",
+      "new_tab": true
+    },
+    {
+      "url": "https://github.com/Ma771as",
+      "title": "https://github.com/Ma771as",
+      "name": "GitHub",
+      "icon": "💻",
+      "new_tab": true
+    },
+    {
+      "url": "https://www.linkedin.com/in/matias-notarangelo-18246b304",
+      "title": "www.linkedin.com/in/matias-notarangelo",
+      "name": "Linkedin",
+      "icon": "🔗",
+      "new_tab": true
+    }
+  ],
+    "timeline": [
+      {
+        "id": "node-1999",
+        "flag": "🇮🇹",
+        "year": "1999",
+        "place": "Italy (Torino, PIE)",
+        "paragraphs": [
+          {"label": "GAME START >>", "text": "Born into a multicultural family (Italian father, Mexican mother), my early years were spent navigating two rich cultures from day one."},
+          {"label": "Experience:", "text": "Beyond learning Italian as my first language and completing primary school, this phase built my natural adaptability and cross-cultural perspective."}
+        ],
+        "note": null,
+        "bullets": [],
+        "tags": ["Italian", "Elementary School", "Middle School", "Adaptability", "Cultural Competence"]
+      },
+      {
+        "id": "node-2013",
+        "flag": "🇲🇽",
+        "year": "2013",
+        "place": "Mexico (Puerto Vallarta, JAL)",
+        "paragraphs": [
+          {"label": "Act II: Across the Ocean >>", "text": "Following my parents' work, I moved to Mexico right after middle school effectively restarting from zero my life in a new, unknow land."},
+          {"label": "Experience:", "text": "I fully mastered Spanish as my second native language and picked up English as a third, turning the culture shock into my own superpower."}
+        ],
+        "note": null,
+        "bullets": [],
+        "tags": ["Spanish", "English", "General High-school Studies"]
+      },
+      {
+        "id": "node-2016",
+        "flag": "🇲🇽",
+        "year": "2016",
+        "place": "Mexico (León, GTO)",
+        "paragraphs": [
+          {"label": "Act III: The Next Move >>", "text": "Chasing better educational opportunities, and my father recently opened new business, we relocated to León, where I began tailoring my high school studies toward business and finance."},
+          {"label": "Experience:", "text": "Completed High-school marking the beginning of my primary course of study In the Universidad Iberoamericana."}
+        ],
+        "note": null,
+        "bullets": [],
+        "tags": ["Specialized High-school Studies (Finance)", "Financial Mathematics", "Quantitative Analysis", "Microsoft Office Suite", "Windows OS"]
+      },
+      {
+        "id": "node-2022",
+        "flag": "🇲🇽",
+        "year": "2022",
+        "place": "Mexico (León, GTO)",
+        "paragraphs": [
+          {"label": "Act IV: The Graduation >>", "text": "I completed my studies in the Universidad Iberoamericana León and wrote my dissertation; This was my first official step into analyzing trust models, internal controls, and data integrity."},
+          {"label": "Experience:", "text": "Earned my BSc in Accounting and Financial Strategies from Universidad Iberoamericana León."}
+        ],
+        "note": "Dissertation: \"Centralized vs. Decentralized Trust: A Comparative Analysis of Data Integrity within the Blockchain Sustainability paradox.\"",
+        "bullets": [],
+        "tags": ["BSc in Accounting and Financial Strategies", "Corporate Finance", "Risk and Portfolio Management", "Strategic Costing & Decision Support", "Audit & Regulatory Compliance", "Internal Controls", "International Financial Reporting (IFRS)", "Governance"]
+      },
+      {
+        "id": "node-2022-ttm",
+        "flag": "🇲🇽",
+        "year": "2022",
+        "place": "Mexico (Silao, GTO)",
+        "paragraphs": [
+          {"label": "Act V: Enter Industry >>", "text": "Hired by Toyota Tsusho México straight out of university to manage Accounts Payable operations. Here, corporate governance moved from theoretical studies to daily practice, enforcing Segregation of Duties (SoD), authoring SOPs, and aligning financial workflows with international audit standards."},
+          {"label": "Title:", "text": "AP Assistant | Finance & Accounting"}
+        ],
+        "note": null,
+        "bullets": [
+        "Executed invoice reception and processing operations, verifying document compliance against strict accounting policies and tax regulations prior to system entry.",
+        "Managed multi-currency invoice and payment workflows, enforcing financial risk controls and segregation of duties (SoD) to prevent fraud and unauthorized transactions.",
+        "Conducted data integrity remediation and root cause analysis, mitigating compliance risks to ensure the continuous accuracy of financial reporting.",
+        "Maintained audit readiness and compliance for ISO 9001:2015 and ISO 27001:2022 standards, while partecipating in Kaizen initiatives to optimize internal inventory and audit controls.",
+        "Authored and updated Standard Operating Procedures (SOPs) for Accounts Payable, aligning operational workflows with corporate compliance requirements and strengthening internal control frameworks."
+        ],
+        "tags": ["ISO 27001:2022", "ISO 9001:2015", "Root Cause Analysis", "Segregation of Duties (SoD)", "SOP Authoring", "Audit Readiness"]
+      },
+      {
+        "id": "node-2024-vol",
+        "flag": "🇪🇺",
+        "year": "2024",
+        "place": "France & Spain (Occitanie / Catalonia)",
+        "paragraphs": [
+          {"label": "Act VI: The Pivot >>", "text": "With a goal to return to Europe, I spent 6 months volunteering across towns in France and Spain to disconnect and reflect on my next career move."},
+          {"label": "Experience:", "text": "During this journey, my curiosity for coding and digital security exploded into a full-time pursuit. I dove headfirst into Linux, scripting, and earning my Google Cybersecurity and Cisco CyberOps credentials."}
+        ],
+        "note": null,
+        "bullets": [],
+        "tags": ["NIST Cybersecurity Framework (CSF)", "IDS/IPS & Network Security", "Linux CLI & Shell Hardening", "Python Security Scripting", "Assets, Threats & Vulnerabilities", "C Programming"]
+      },  
+      {
+        "id": "node-2024",
+        "flag": "🇵🇹",
+        "year": "2024",
+        "place": "Portugal (Lisbon, LX)",
+        "paragraphs": [
+          {"label": "Act VII: Porto Seguro >>", "text": "Landed an IT Technical Support role at Concentrix + Webhelp, establishing my professional base in Europe. This role focused on endpoint security, identity verification, PII/SPII protection under GDPR, and blocking social engineering/ATO attempts in live corporate operations."},
+          {"label": "Title:", "text": "Technical Support Specialist | IT Operations"}
+        ],
+        "note": "Bonus: Began building technical personal projects thanks to Harvard CS50 SQL and self-driven learning, developing skills in SQL databases, environment setup, and system hardening.",
+        "bullets": [
+          "Provided Tier 1 technical support and endpoint security management for the iOS and macOS ecosystem, diagnosing system vulnerabilities and technical malfunctions to maintain hardware/software integrity.",
+          "Enforced stringent identity verification and PII/SPII data protection protocols for EMEIA users, successfully mitigating social engineering and account takeover (ATO) risks in alignment with privacy regulations.",
+          "Monitored compliance metrics and key performance indicators (KPIs), utilizing data-driven insights to optimize operational efficiency and technical control effectiveness.",
+          "Delivered security awareness guidance to end-users, promoting the adoption of Multi-Factor Authentication (MFA), secure cloud encryption, and remote data-wipe protocols to minimize human risk."
+        ],
+        "tags": ["Identity Verification", "Anti-Social Engineering", "GDPR", "SQL", "System Hardening", "PII & SPII Protection", "Networking", "Troubleshooting Methodology"]
+      },   
+      {
+        "id": "node-2025",
+        "flag": "🇵🇹",
+        "year": "2025",
+        "place": "Portugal (Lisbon, LX)",
+        "paragraphs": [
+          {"label": "Act VIII: Accenture >>", "text": "Stepped into a Trust & Safety Analyst role at Accenture Portugal to tackle digital risk and content governance at scale. The position combined high-volume risk assessments, policy compliance audits, and close collaboration with Red Teams on LLM adversarial prompting and AI safety governance."},
+          {"label": "Title:", "text": "Content reviewer Analyst | Trust & Safety"}
+        ],
+        "note": null,
+        "bullets": [
+         "Conducted high-volume risk analysis of digital content to identify policy breaches, behavioral anomalies, and emerging threat patterns, ensuring timely mitigation of operational and reputational risk.", 
+         "Applied investigative judgment to manage complex escalations, assessing high-risk cases against established compliance frameworks and governance thresholds.",
+         "Contributed to data-driven quality assurance initiatives, translating audit metrics into continuous process improvements and control optimizations.",
+         "Collaborated directly with the Red Team on LLM adversarial prompting analysis and alignment initiatives, focusing on contextualized threat modeling, AI safety governance, and response refinement.",
+         "Executed ad hoc risk assessments and special compliance projects to address emerging vulnerabilities, policy exceptions, and novel threat vectors outside of standard workflows."
+        ],
+        "tags": ["Digital Risk Analysis", "LLM Adversarial Prompting", "AI Safety Governance", "Threat Modeling", "Compliance Audit", "Red Team Collaboration"]
+      },
+      {
+        "id": "node-2025-sp",
+        "flag": "🇪🇸",
+        "year": "2025",
+        "place": "Spain (Madrid)",
+        "paragraphs": [
+          {"label": "Act IX: The Specialization >>", "text": "While at Accenture, I committed to formalizing my threat analysis capabilities by completing a 1-year Master’s in Intelligence Analysis with LISA Institute and UDIMA."},
+          {"label": "Experience:", "text": "Specialized in OSINT, cyber investigations, and strategic threat evaluation, synthesizing financial audit precision with technical intelligence frameworks. And delivered my second dissertation."}
+        ],
+        "note": "Dissertation: \"Analysis of the Threat and mitigation strategies against Initial Access Brokers (IABs) TTPs in the European Union Energy Sector\"",
+        "bullets": [],
+        "tags": ["Master’s in Intelligence Analysis", "OSINT", "Cyber Intelligence", "Analysis of Competing Hypotheses (ACH)", "Maltego", "MITRE ATT&CK", "Linux"]
+      }
+    ]
+}
+
+          

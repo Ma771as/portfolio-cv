@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Matias Notarangelo | GUI CV</title>
+
+        <link rel="stylesheet" href="style.css">
+        
+        
+        <!-- Space Grotesk font from Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+        <!-- jsVectorMap CSS y JS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsvectormap/dist/css/jsvectormap.min.css" />
+        <script src="https://cdn.jsdelivr.net/npm/jsvectormap"></script>
+        <script src="https://cdn.jsdelivr.net/npm/jsvectormap/dist/maps/world.js"></script>
+    </head>
+
+    <body>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#whoami">Who am I?</a></li>
+                <li><a href="#pcerts">Certifications</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#timeline">Experience & Timeline</a></li>
+                <li><a href="#skill-map">Global Reach & Languages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+<!-- HERO: Introduction to the web and CV -->
+        <section class="hero">
+            <div class="hero-card">
+                <p id="greet">Hi my name is</p>
+                <h1>Matias Notarangelo</h1>
+                <h2 id="role">A Cybersecurity Professional</h2>
+
+                <p class="hero-summary">
+                    I am a Cybersecurity Professional seeking to specialize in Governance, Risk, and Compliance, inspired by a strong curiosity for how companies manage risk, protect systems, and safeguard digital trust.
+                </p>
+                    <p class="hero-summary">
+                    My path isn't traditional, connecting financial controls, Trust and Safety, threat intelligence, and hands-on web application vulnerability research. This mix of corporate audit awareness and technical offensive exploration gives me a practical, multi-angled view of risk. Feel free to explore my background, certifications, and hands-on projects below.
+                    </p>
+                
+            <div class="hero-actions">
+                <!-- display a "contact me!" button -->
+                <button id="contact-btn">CONTACT ME!</button>
+                <a href="" download="" class="download-cv-btn">DOWNLOAD CV (PDF)</a>
+            </div>
+
+
+                <!-- Indicador de Scroll -->
+                <a href="#whoami" class="scroll-indicator" aria-label="Scroll down">
+                    <span>Scroll to explore</span>
+                    <div class="arrow-down">⌄</div>
+                </a>
+            </div>
+    
+        
+        </section>
+
+<!-- WHOAMI: Photo, Summary and Education Trajectory-->
+        <section id="whoami">
+            <h3>Who am I?</h3>
+        
+        
+            <div class="flex-container-whoami">
+                <div class="left-column">
+
+                    
+                    <div class="whoami-one">
+                        <!-- Display Photo: TODO -->
+                        <img src="https://placehold.co/350x400/5b2c6f/ffffff?text=Tu+Foto" alt="placeholder photo">
+                    </div>
+
+                    <div class="whoami-two">
+                        <!-- under the photo a small summary CV like-->
+                        <p>My foundation blends formal education with active, self-directed technical training. Academic degrees in financial strategies and intelligence analysis gave me a strong framework for risk management, internal controls, and threat modeling. To bridge theory with practice, I’ve continually built out my technical skills, earning credentials like CompTIA Security+, mastering SQL for data analysis, and developing custom security scripts.</p>
+                    </div>
+                </div>
+
+                <div class="whoami-three">
+                    <!-- What did I study? Highlight -->
+                    <p>Here is my educational background</p>
+
+                    {% for e in education %}
+                    <h4 class="degree-title"> {{ e.degree }} </h4>
+                  
+                    <span class="institute"> {{ e.school }} | {{ e.location}} | {{ e.date}} </span>
+                    <ul>
+                        {% for b in e.bullets %}
+                        <li> {{ b }} </li>
+                        {% endfor %}
+                    </ul>
+                  {% endfor %}
+
+                </div>
+            </div>
+        </section>
+
+<!-- CERTIFICATIONS: What did I do to specialize myself? -->
+        <section id="pcerts">
+            <h3>Certifications</h3>
+
+            <div class="certs-container">
+                
+                {% for c in certifications %}
+                <a href="{{ c.url }}" target="_blank" rel="noopener noreferrer" class="cert-card">
+                    <img src="./images/{{ c.image }}" alt="{{ c.alt }}">
+                    <h4> {{ c.name }} </h4>
+                    <span class="issuer"> {{ c.issuer }} </span>
+                </a>
+                {% endfor %}
+            </div>
+        </section>
+        
+ <!--PROJECTS: What have I done with my life?  -->
+        <section id="projects">
+            <h3>Projects</h3>
+        
+
+            <div class="project-grid">
+
+               {% for p in projects %}
+                <article class="project-card">
+                    <div class="project-header">
+                        <h4>{{ p.title }}</h4>
+                        <div class="tech-tags">
+                            {% for tag in p.tags %}
+                            <span class="tag">{{ tag }}</span>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        {{ p.description }}
+                    </p>
+                        {% if p.url %}
+                        <div class="project-links">
+                            <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" class="github-btn">View on GitHub >></a>
+                        </div>
+                        {% else %}
+                        <div class="project-static"><a>{{ p.status }}</a></div>
+                        {% endif %}
+                    
+                </article>
+                {% endfor %}
+            </div>
+
+            <div class="toggle-projects-container">
+            <button id="toggle-projects-btn" class="toggle-projects-btn">
+                <span class="btn-text">Show More Projects</span>
+                <span class="arrow-icon">⌄</span>
+            </button>
+
+        </div>
+    
+        </section>
+<!-- TIMELINE: Iteractively explain changes in country, career etc. -->
+
+        <section id="timeline">
+            <h3>Experience & Timeline</h3>
+            <p>Reading through this CV, you may have noticed some important switches between countries which as you may imagine have impacted both my trajectory, my lifestyle and my way of thinking. This sections is to exlain why I have committed myself to these challenges, and what the reasoning behind them was.</p>
+
+            <div class="timeline-container">
+                <div class=" timeline-guide"></div>
+
+                <div class="timeline-items">
+                    {% for node in timeline %}
+                    <button class="timeline-item{% if loop.first %} active{% endif %}" data-target="{{ node.id }}">
+                        <span class="flag">{{ node.flag }}</span>
+                        <span class="year">{{ node.year }}</span>
+                    </button>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <!-- Nodes info -->
+            <div class="timeline-detail-container">
+                {% for node in timeline %}
+                <div id="{{ node.id }}" class="timeline-detail-card{% if loop.first %} active{% endif %}">
+                    <h4>{{ node.place }}</h4>
+                    
+                    {% for p in node.paragraphs %}
+                    <p><strong>{{ p.label }} </strong>{{ p.text }}</p>
+                    {% endfor %}
+
+                    {% if node.note %}
+                    <p><small>{{ node.note }}</small></p>
+                    {% endif %}
+
+                    {% if node.bullets %}
+                    <div class="timeline-subcard">
+                        <ul>
+                            {% for b in node.bullets %}
+                            <li>{{ b }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    {% endif %}
+
+                    <div class="tech-tags">
+                        {% for tag in node.tags %}
+                        <span class="tag">{{ tag }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+<!-- INTERACTIVE MAP -->
+        <section id="skill-map">
+            <h3>Global Reach & Languages</h3>
+            <p>By this point of the page you will surely understand that languages are a huge part of my competence, as communication in general is, so lets play a game!</p>
+            <p>Select one or multiple languages to see geographic coverage and global population reach.</p>
+
+            <!-- Language selector buttons -->
+             <div class="lang-selector-container">
+                <button class="lang-btn" data-lang="it">🇮🇹 Italian</button>
+                <button class="lang-btn" data-lang="es">🇪🇸 Spanish</button>
+                <button class="lang-btn" data-lang="en">🇬🇧 English</button>
+                <button class="lang-btn" data-lang="fr">🇫🇷 French</button>
+                <button class="lang-btn" data-lang="pt">🇵🇹 Portuguese</button>
+             </div>
+
+             <!-- world map box -->
+             <div id="world-map" style="width: 100%; height: 400px;"></div>
+
+             <!-- statistics panel -->
+              <div id="lang-stats" class="lang-stats-card">
+                <p>Select a language above to calculate reach.</p>
+              </div>
+        </section>
+            
+
+<!-- CONTACTS: How to contact me? -->
+        <section id="contact">
+            <h3>Contact</h3>
+            <p>Feel free to reach out for opportunities, security consultations, or just to connect!</p>
+
+            
+            <div class="contact-container">
+            {% for c in contacts %}
+                <a href="{{ c.url }}"{% if c.new_tab %} target="_blank" rel="noopener noreferrer"{% endif %} class="contact-card">
+                    <span class="contact-icon"> {{ c.icon }} </span>
+                    <h4> {{c.name }} </h4>
+                    <p> {{ c.title }} </p>
+                </a>
+            {% endfor %}
+             
+            </div>
+        </section>
+        <script src="script.js"></script>
+    </body>
+</html>
