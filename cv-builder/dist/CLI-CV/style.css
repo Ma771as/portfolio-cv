@@ -1,0 +1,319 @@
+/* viola - #a146c9 */
+/* oro - #f0c22a */
+/* oro:hover - */
+/* grafene-black - #16161a*/
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #16161a;
+    color: #f1f1f1;
+    font-family: "Fira Code", monospace;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.command-output p {
+    line-height: 1.5;
+}
+
+.title-header {
+    margin-top: 14px;
+    margin-bottom: 3px;
+    font-weight: 600;
+}
+
+.sub-header {
+    color: #a0a0a0;
+    margin-bottom: 12px;
+}
+
+#terminal {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.input-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.prompt {
+    color: #a146c9;
+    font-weight: 600;
+}
+
+#cli-input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    flex-grow: 1;
+}
+
+.history-item {
+    margin-bottom: 15px;
+}
+
+.command-echo {
+    margin-bottom: 5px;
+}
+
+.command-output {
+    padding-left: 10px;
+    color: #e0e0e0;
+}
+
+.command-output.error {
+    color: #ff5555; 
+}
+
+.cmd {
+    color: #a146c9;
+    font-weight: bold;
+}
+
+/* a {
+    color: #f1c40f;
+    font-weight: bold;
+    font-family: "Fira Code", monospace;
+} */
+
+
+
+.prompt .user {
+    color: #f1c40f;
+    font-weight: 600;
+}
+
+.prompt .at {
+    color: #f1f1f1; 
+}
+
+.prompt .host {
+    color: #a146c9; 
+    font-weight: 600;
+}
+
+.prompt .symbol {
+    color: #e0e0e0; 
+}
+
+ul {
+    padding-left: 70px;
+}
+
+.themes-opt {
+    display: flex;
+    gap: 35px; 
+    color: #a146c9;
+    font-weight: 600;
+}
+/* PROJECT SECTION */
+.projects-list {
+    margin-top: 5px;
+}
+
+.project-item {
+    padding-left: 5px;
+}
+
+.project-item strong {
+    font-size: 1rem;
+}
+
+.project-item .sub-header {
+    margin-top: 4px;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.project-item a {
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.project-item a:hover {
+    text-decoration: underline;
+}
+
+
+/* --- --- THEMES --- ---  */
+/* NATIVE THEME */
+body.theme-native {
+    background-color: #16161a;
+    color: #f1f1f1;
+}
+
+body.theme-native .prompt .user { 
+    color: #f0c22a; 
+}
+
+body.theme-native .prompt .host {
+     color: #a146c9; 
+    }
+
+body.theme-native a {
+    color: #f1c40f;
+    font-weight: bold;
+    font-family: "Fira Code", monospace;
+}
+
+body.theme-native a:hover {
+    color: #f1c40f;
+}
+
+body.theme-native .project-name {
+    color: #f1c40f;
+}
+
+/* DARK THEME */
+body.theme-dark {
+    background-color: #343435;
+    color: #f1f1f1;
+}
+
+body.theme-dark .prompt .user,
+body.theme-dark .prompt .host { 
+    color: #5af78e; 
+    font-weight: 600;
+}
+
+body.theme-dark .cmd {
+    color: #5af78e;
+}
+
+body.theme-dark .sub-header {
+    color: #cccccc;
+}
+
+body.theme-dark a {
+    color: #5af78e;
+    font-weight: bold;
+    font-family: "Fira Code", monospace;
+}
+
+body.theme-dark a:hover {
+    color: #5af78e;
+}
+
+body.theme-dark .themes-opt { 
+    color: #5af78e; 
+}
+
+body.theme-dark .project-name {
+    color: #5af78e;
+}
+/* BLUE MATRIX */
+body.theme-blue-matrix {
+    background-color: #000b1e;
+    color: #00f0ff;
+}
+body.theme-blue-matrix .prompt .user { color: #00f0ff; }
+body.theme-blue-matrix .prompt .host { color: #7000ff; }
+body.theme-blue-matrix .cmd { color: #00f0ff; }
+
+body.theme-blue-matrix .sub-header {
+    color: #00bfff;
+}
+
+body.theme-blue-matrix a {
+    color: #7000ff;
+    font-weight: bold;
+    font-family: "Fira Code", monospace;
+}
+
+body.theme-blue-matrix a:hover {
+    color: #7000ff;
+}
+
+body.theme-blue-matrix .themes-opt { 
+    color: #00f0ff; 
+}
+
+body.theme-blue-matrix .project-name {
+    color: #00f0ff;
+}
+/* UBUNTU THEME */
+body.theme-ubuntu {
+    background-color: #300a24;
+    color: #ffffff;
+}
+body.theme-ubuntu .prompt .user { color: #5af78ec5; }
+body.theme-ubuntu .prompt .host { color: #e95420; }
+body.theme-ubuntu .cmd { color: #387eeda5; }
+
+body.theme-ubuntu .sub-header {
+    color: #aea79f;
+}
+
+body.theme-ubuntu a {
+    color: #387eeda5;
+    font-weight: bold;
+    font-family: "Fira Code", monospace;
+}
+
+body.theme-ubuntu a:hover {
+    color: #387eeda5;
+}
+
+body.theme-ubuntu .themes-opt { 
+    color: #e95420; 
+}
+
+body.theme-ubuntu .project-name {
+    color: #e95420;
+}
+/* --- ASCII ART --- */
+.banner-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.banner-text {
+    flex: 0 0 auto;
+    white-space: normal;
+}
+
+/* ASCII Art per theme */
+.ascii-art {
+    font-family: "Fira Code", monospace;
+    white-space: pre;
+    line-height: 1.0;
+    width: 380px;
+    height: 200px;
+    overflow: hidden;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+}
+
+body.theme-native .ascii-art {
+    color: #f0c22a;
+    font-size: 0.36rem;
+}
+
+body.theme-blue-matrix .ascii-art {
+    color: #00f0ff;
+    font-size: 0.37rem;
+}
+
+body.theme-dark .ascii-art {
+    color: #5af78e;
+    font-size: 0.33rem;
+}
+
+body.theme-ubuntu .ascii-art {
+    color: #e95420;
+    font-size: 0.40rem;
+}
