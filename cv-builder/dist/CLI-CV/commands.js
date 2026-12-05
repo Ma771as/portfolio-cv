@@ -208,43 +208,50 @@ const COMMANDS = {
     education: `
     <p>Here is my education background!</p>
 
-    <p class="title-header">PROFESSIONAL MASTER’S IN INTELLIGENCE ANALYSIS</p>
-    <p class="sub-header">LISA Institute - Universidad a Distancia de Madrid | Madrid, Spain | DEC 2025</p>
+    
+        <p class="title-header">PROFESSIONAL MASTER’S IN INTELLIGENCE ANALYSIS</p>
+        <p class="sub-header">LISA Institute - Universidad a Distancia de Madrid | Madrid, Spain | DEC 2025</p>
+    
+        <p class="title-header">BSc IN ACCOUNTING AND FINANCIAL STRATEGIES</p>
+        <p class="sub-header">Universidad Iberoamericana León | León (GTO), Mexico | APR 2022</p>
+    
 
-    <p class="title-header">BSc IN ACCOUNTING AND FINANCIAL STRATEGIES</p>
-    <p class="sub-header">Universidad Iberoamericana León | León (GTO), Mexico | APR 2022</p>
     `,
     projects: `
     <div class="projects-list">
+            
             <div class="project-item">
                 <p class="project-name"><strong>1 -- Threat Intelligence & IAB Hybrid Threat Assessment</strong></p>
                 <p class="sub-header">Automated Python/Bash ecosystem using AlienVault OTX API paired with ACH/Diamond model threat analysis on Initial Access Brokers in energy infrastructure.</p>
             </div>
-            <br>
-
+                <br>
+            
             <div class="project-item">
                 <p class="project-name"><strong>2 -- Relational Intelligence SQL Database</strong></p>
                 <p class="sub-header">8-table relational SQL database schema designed to structure raw threat telemetry, evaluate source reliability, and map entity interactions.</p>
             </div>
-            <br>
-
+                <br>
+            
             <div class="project-item">
                 <p class="project-name"><strong>3 -- CSV Driven Gen AI Quiz Engine</strong></p>
                 <p class="sub-header">Client-side vanilla JavaScript web app built to simulate certification exams by parsing grounded CSV datasets with prompt engineering frameworks.</p>
             </div>
-            <br>
+                <br>
             
             <div class="project-item">
                 <p class="project-name"><strong>4 -- Automated Project Starter Script</strong></p>
                 <p class="sub-header">Bash automation utility designed to rapidly generate standardized directory hierarchies, initial documentation headers, and research notes.</p>
             </div>
-            <br>
-
+                <br>
+            
             <div class="project-item">
                 <p class="project-name"><strong>5 -- Cryptographic Password Generator Utility</strong></p>
                 <p class="sub-header">Bash security utility using OpenSSL to produce cryptographically secure, high-entropy passwords with custom length logic.</p>
             </div>
-        </div>
+                
+            
+    </div>
+            
         <p> -- - -- - -- - -- </p>
 
         <p>Usage: <span class="cmd">project go &lt;project-num&gt;</span></p>
@@ -252,46 +259,74 @@ const COMMANDS = {
         `,
     certs: `
     <div class="certs-list">
+    
             <p><a href="https://www.credly.com/badges/43db8a1b-49aa-4045-8797-7509d4015a75/public_url" target="_blank" rel="noopener noreferrer">Security+ (SY0-701)</a></p>
+    
             <p><a href="https://www.credly.com/badges/d2ea9c7d-a59d-48b5-b82a-e8c44f55d914/public_url" target="_blank" rel="noopener noreferrer">Reinvention with Agentic AI</a></p>
+    
             <p><a href="https://www.credly.com/badges/65515048-37a3-4480-894f-5fd372588fa4/public_url" target="_blank" rel="noopener noreferrer">Generative AI Leader</a></p>
+    
             <p><a href="https://www.credly.com/badges/93470ff6-da0a-4975-9327-acc14b54ff88/public_url" target="_blank" rel="noopener noreferrer">Google Cybersecurity Professional Certificate V2</a></p>
+    
             <p><a href="https://portswigger.net/web-security" target="_blank" rel="noopener noreferrer">Web Security Academy (Ongoing)</a></p>
+    
         </div>
         `,
     exp: `
         <div class="timeline-list">
+        
             <div class="exp-item">
                 <p><strong>2022 - Toyota Tsusho México | AP Assistant (Finance & Accounting)</strong></p>
                 <ul>
+                    
                     <li>Executed invoice reception and processing operations, verifying document compliance against strict accounting policies and tax regulations prior to system entry.</li>
+                    
                     <li>Managed multi-currency invoice and payment workflows, enforcing financial risk controls and segregation of duties (SoD) to prevent fraud and unauthorized transactions.</li>
+                    
                     <li>Conducted data integrity remediation and root cause analysis, mitigating compliance risks to ensure the continuous accuracy of financial reporting.</li>
+                    
                     <li>Maintained audit readiness and compliance for ISO 9001:2015 and ISO 27001:2022 standards, while partecipating in Kaizen initiatives to optimize internal inventory and audit controls.</li>
+                    
                     <li>Authored and updated Standard Operating Procedures (SOPs) for Accounts Payable, aligning operational workflows with corporate compliance requirements and strengthening internal control frameworks.</li>
+                    
                 </ul>
             </div>
             <br>
+        
             <div class="exp-item">
                 <p><strong>2024 - Concentrix + Webhelp | Technical Support Specialist (IT Operations)</strong></p>
-                 <ul>
+                <ul>
+                    
                     <li>Provided Tier 1 technical support and endpoint security management for the iOS and macOS ecosystem, diagnosing system vulnerabilities and technical malfunctions to maintain hardware/software integrity.</li>
+                    
                     <li>Enforced stringent identity verification and PII/SPII data protection protocols for EMEIA users, successfully mitigating social engineering and account takeover (ATO) risks in alignment with privacy regulations.</li>
+                    
                     <li>Monitored compliance metrics and key performance indicators (KPIs), utilizing data-driven insights to optimize operational efficiency and technical control effectiveness.</li>
+                    
                     <li>Delivered security awareness guidance to end-users, promoting the adoption of Multi-Factor Authentication (MFA), secure cloud encryption, and remote data-wipe protocols to minimize human risk.</li>
-                  </ul>
+                    
+                </ul>
             </div>
             <br>
+        
             <div class="exp-item">
                 <p><strong>2025 - Accenture | Content Reviewer Analyst (Trust & Safety)</strong></p>
                 <ul>
+                    
                     <li>Conducted high-volume risk analysis of digital content to identify policy breaches, behavioral anomalies, and emerging threat patterns, ensuring timely mitigation of operational and reputational risk.</li>
+                    
                     <li>Applied investigative judgment to manage complex escalations, assessing high-risk cases against established compliance frameworks and governance thresholds.</li>
+                    
                     <li>Contributed to data-driven quality assurance initiatives, translating audit metrics into continuous process improvements and control optimizations.</li>
+                    
                     <li>Collaborated directly with the Red Team on LLM adversarial prompting analysis and alignment initiatives, focusing on contextualized threat modeling, AI safety governance, and response refinement.</li>
+                    
                     <li>Executed ad hoc risk assessments and special compliance projects to address emerging vulnerabilities, policy exceptions, and novel threat vectors outside of standard workflows.</li>
+                    
                 </ul>
             </div>
+            
+        
         </div>`,
     gui: ``,
     clear: ``,
@@ -308,10 +343,16 @@ const COMMANDS = {
     <p>Usage: <span class="cmd">theme set &lt;theme-name&gt;</span></p>
     `,
     contacts: `
-    <p><strong>1 -- email:</strong>      matiasnotarangelolee@gmail.com</p> 
-    <p><strong>2 -- whatsapp:</strong>   +351911553956</p> 
-    <p><strong>3 -- github:</strong>     https://github.com/Ma771as</p> 
-    <p><strong>4 -- linkedin:</strong>   https://www.linkedin.com/in/matias-notarangelo-18246b304/</p> 
+    
+        <p><strong>1 -- email:</strong>  matiasnotarangelolee@gmail.com</p>
+    
+        <p><strong>2 -- whatsapp:</strong>  +351 911 553 956</p>
+    
+        <p><strong>3 -- github:</strong>  https://github.com/Ma771as</p>
+    
+        <p><strong>4 -- linkedin:</strong>  www.linkedin.com/in/matias-notarangelo</p>
+    
+
     <p> -- - -- - -- - -- </p>
     
     <p>Usage: <span class="cmd">contact use &lt;contact-num&gt;</span></p>

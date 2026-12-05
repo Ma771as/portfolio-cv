@@ -320,7 +320,8 @@
         "Maintained audit readiness and compliance for ISO 9001:2015 and ISO 27001:2022 standards, while partecipating in Kaizen initiatives to optimize internal inventory and audit controls.",
         "Authored and updated Standard Operating Procedures (SOPs) for Accounts Payable, aligning operational workflows with corporate compliance requirements and strengthening internal control frameworks."
         ],
-        "tags": ["ISO 27001:2022", "ISO 9001:2015", "Root Cause Analysis", "Segregation of Duties (SoD)", "SOP Authoring", "Audit Readiness"]
+        "tags": ["ISO 27001:2022", "ISO 9001:2015", "Root Cause Analysis", "Segregation of Duties (SoD)", "SOP Authoring", "Audit Readiness"],
+        "cli_title": "Toyota Tsusho México | AP Assistant (Finance & Accounting)"
       },
       {
         "id": "node-2024-vol",
@@ -351,7 +352,8 @@
           "Monitored compliance metrics and key performance indicators (KPIs), utilizing data-driven insights to optimize operational efficiency and technical control effectiveness.",
           "Delivered security awareness guidance to end-users, promoting the adoption of Multi-Factor Authentication (MFA), secure cloud encryption, and remote data-wipe protocols to minimize human risk."
         ],
-        "tags": ["Identity Verification", "Anti-Social Engineering", "GDPR", "SQL", "System Hardening", "PII & SPII Protection", "Networking", "Troubleshooting Methodology"]
+        "tags": ["Identity Verification", "Anti-Social Engineering", "GDPR", "SQL", "System Hardening", "PII & SPII Protection", "Networking", "Troubleshooting Methodology"],
+        "cli_title": "Concentrix + Webhelp | Technical Support Specialist (IT Operations)"
       },   
       {
         "id": "node-2025",
@@ -370,7 +372,8 @@
          "Collaborated directly with the Red Team on LLM adversarial prompting analysis and alignment initiatives, focusing on contextualized threat modeling, AI safety governance, and response refinement.",
          "Executed ad hoc risk assessments and special compliance projects to address emerging vulnerabilities, policy exceptions, and novel threat vectors outside of standard workflows."
         ],
-        "tags": ["Digital Risk Analysis", "LLM Adversarial Prompting", "AI Safety Governance", "Threat Modeling", "Compliance Audit", "Red Team Collaboration"]
+        "tags": ["Digital Risk Analysis", "LLM Adversarial Prompting", "AI Safety Governance", "Threat Modeling", "Compliance Audit", "Red Team Collaboration"],
+        "cli_title": "Accenture | Content Reviewer Analyst (Trust & Safety)"
       },
       {
         "id": "node-2025-sp",
