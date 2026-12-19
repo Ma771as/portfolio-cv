@@ -3,12 +3,6 @@ const historyContainer = document. querySelector('.history');
 
 const PROMPT_HTML = `<span class="prompt"><span class="user">visitor</span><span class="at">@</span><span class="host">matias</span><span class="symbol">:~$</span></span>`;
 
-const CONTACT_LINKS = {
-    "1": "mailto:matiasnotarangelolee@gmail.com",
-    "2": "https://wa.me/351911553956",
-    "3": "https://github.com/Ma771as",
-    "4": "https://www.linkedin.com/in/matias-notarangelo-18246b304"
-}
 
 const VALID_THEMES = ['native', 'blue-matrix', 'ubuntu', 'dark'];
 
@@ -16,13 +10,7 @@ const cmdHistory = [];
 let historyIndex = -1;
 let tempInput = '';
 
-const PROJECT_LINKS = {
-    "1": "https://github.com/Ma771as/Cyber-Security/tree/main/IAB-Threat-Intelligence-Framework-2026",
-    "2": "https://github.com/Ma771as/Cyber-Security/tree/main/CS50-SQL-Intelligence",
-    "3": "https://github.com/Ma771as/Cyber-Security/tree/main/GenAI-Practice-Set",
-    "4": "https://github.com/Ma771as/Cyber-Security/blob/main/Automation/bash-script/README_project-starter.md",
-    "5": "https://github.com/Ma771as/Cyber-Security/blob/main/Automation/bash-script/README_pwdgenerator.md"
-};
+
 
 // WELCOME SECTION
 function getCurrentTheme() {
@@ -136,7 +124,7 @@ cliInput.addEventListener('keydown', function(event) {
             } else {
                 outputDiv.innerHTML =`
                     <div class="command-echo">${PROMPT_HTML} ${rawInput}</div>
-                    <div class="command-output error">Invalid contact option: ${option}. Choose 1, 2, 3, or 4.</div>
+                    <div class="command-output error">Invalid contact option: ${option}. Choose a number from 1 to ${Object.keys(CONTACT_LINKS).length}.</div>
                 `;
             }
             historyContainer.appendChild(outputDiv);
@@ -155,7 +143,7 @@ cliInput.addEventListener('keydown', function(event) {
             } else {
                 outputDiv.innerHTML = `
                     <div class="command-echo">${PROMPT_HTML} ${rawInput}</div>
-                    <div class="command-output error">Invalid project option: ${option}. Choose 1, 2, 3, 4, or 5.</div>
+                    <div class="command-output error">Invalid project option: ${option}. Choose a number from 1 to ${Object.keys(PROJECT_LINKS).length}.</div>
                 `;
             }
             historyContainer.appendChild(outputDiv);

@@ -1,3 +1,29 @@
+const CONTACT_LINKS = {
+    
+    "1": "mailto:matiasnotarangelolee@gmail.com",
+    
+    "2": "https://wa.me/351911553956",
+    
+    "3": "https://github.com/Ma771as",
+    
+    "4": "https://www.linkedin.com/in/matias-notarangelo-18246b304",
+    
+};
+
+const PROJECT_LINKS = {
+    
+    "1": "https://github.com/Ma771as/Cyber-Security/tree/main/IAB-Threat-Intelligence-Framework-2026",
+    
+    "2": "https://github.com/Ma771as/Cyber-Security/tree/main/CS50-SQL-Intelligence",
+    
+    "3": "https://github.com/Ma771as/Cyber-Security/tree/main/GenAI-Practice-Set",
+    
+    "4": "https://github.com/Ma771as/Cyber-Security/blob/main/Automation/bash-script/README_project-starter.md",
+    
+    "5": "https://github.com/Ma771as/Cyber-Security/blob/main/Automation/bash-script/README_pwdgenerator.md",
+    
+};
+
 const THEME_BANNERS = {
             native: `
             <div class="banner-container">
@@ -322,6 +348,20 @@ const COMMANDS = {
                     <li>Collaborated directly with the Red Team on LLM adversarial prompting analysis and alignment initiatives, focusing on contextualized threat modeling, AI safety governance, and response refinement.</li>
                     
                     <li>Executed ad hoc risk assessments and special compliance projects to address emerging vulnerabilities, policy exceptions, and novel threat vectors outside of standard workflows.</li>
+                    
+                </ul>
+            </div>
+            <br>
+        
+            <div class="exp-item">
+                <p><strong>2026 - Order Manager | Global Business Services (GBS)</strong></p>
+                <ul>
+                    
+                    <li>Support order-to-delivery operations within Siemens Global Business Services (GBS) under the MarCom, Sales and Delivery Services (MSD) business line.</li>
+                    
+                    <li>Manage end-to-end order processing, validation, and delivery coordination across internal units and external customers.</li>
+                    
+                    <li>Utilize SAP as the primary enterprise system to track order lifecycles, maintain data accuracy, and ensure compliance with operational workflows.</li>
                     
                 </ul>
             </div>

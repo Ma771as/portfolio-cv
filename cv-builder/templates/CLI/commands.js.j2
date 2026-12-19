@@ -1,3 +1,15 @@
+const CONTACT_LINKS = {
+    {% for c in contacts %}
+    "{{ loop.index }}": "{{ c.url }}",
+    {% endfor %}
+};
+
+const PROJECT_LINKS = {
+    {% for p in projects | selectattr("cli_summary") %}
+    "{{ loop.index }}": "{{ p.url }}",
+    {% endfor %}
+};
+
 const THEME_BANNERS = {
             native: `
             <div class="banner-container">

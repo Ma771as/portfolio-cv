@@ -3,27 +3,26 @@ import os
 import shutil
 from jinja2 import Environment, FileSystemLoader
 
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+
 with open("cv_data.json") as f:
     cv_data = json.load(f)
 
 env = Environment(loader=FileSystemLoader("templates"))  
 
-template_gui = env.get_template("GUI/index.html.j2")                
-text_gui = template_gui.render(**cv_data) 
+def build_site(template_name, output_folder, output_file, static_folder):
+    template = env.get_template(template_name)                
+    text = template.render(**cv_data) 
 
 
-os.makedirs("dist/GUI-CV", exist_ok=True)
-with open("dist/GUI-CV/index.html", "w", encoding="utf-8") as f:
-    f.write(text_gui)
+    os.makedirs(output_folder, exist_ok=True)
+    with open(f"{output_folder}/{output_file}", "w", encoding="utf-8") as f:
+        f.write(text)
 
-shutil.copytree("static/gui-cv", "dist/GUI-CV", dirs_exist_ok=True)
+    shutil.copytree(static_folder, output_folder, dirs_exist_ok=True)
 
 
-template_cli = env.get_template("CLI/commands.js.j2")                
-text_cli = template_cli.render(**cv_data)
+shutil.rmtree("dist", ignore_errors=True)
 
-os.makedirs("dist/CLI-CV", exist_ok=True)
-with open("dist/CLI-CV/commands.js", "w", encoding="utf-8") as f:
-    f.write(text_cli)
-
-shutil.copytree("static/cli-cv", "dist/CLI-CV", dirs_exist_ok=True)
+build_site("GUI/index.html.j2", "dist/GUI-CV", "index.html", "static/gui-cv")
+build_site("CLI/commands.js.j2", "dist/CLI-CV", "commands.js", "static/cli-cv")

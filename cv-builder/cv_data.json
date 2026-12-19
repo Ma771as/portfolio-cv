@@ -88,7 +88,7 @@
         "Web Application"
       ],
       "description": "Designed and built a browser-based interactive terminal interface to showcase professional qualifications. Engineered custom command-parsing logic, dynamic visual feedback, and responsive retro-styled UI elements to deliver an engaging dual-mode portfolio experience.",
-      "url": "https://github.com/Ma771as/Cyber-Security/tree/main/IAB-Threat-Intelligence-Framework-2026",
+      "url": "https://github.com/Ma771as/portfolio-cv/tree/main/CLI-CV",
       "status": null,
       "cli_summary": null
     },
@@ -387,6 +387,24 @@
         "note": "Dissertation: \"Analysis of the Threat and mitigation strategies against Initial Access Brokers (IABs) TTPs in the European Union Energy Sector\"",
         "bullets": [],
         "tags": ["Master’s in Intelligence Analysis", "OSINT", "Cyber Intelligence", "Analysis of Competing Hypotheses (ACH)", "Maltego", "MITRE ATT&CK", "Linux"]
+      },
+      {
+        "id": "node-2026",
+        "flag": "🇵🇹",
+        "year": "2026",
+        "place": "Portugal (Lisbon, LX)",
+        "paragraphs": [
+          {"label": "Act X: ENTER SIEMENS >>", "text": "After earning my CompTIA Security+, I joined Siemens Global Business Services (GBS) as an Order Manager, managing end-to-end SAP workflows around data integrity and operational compliance while building toward Bug-Bounty Hunting."},
+          {"label": "Title:", "text": "Order Manager | Global Business Services (GBS)"}
+        ],
+        "note": "Bonus: Deepened my Python skills, built automation projects—including this interactive CV, and developed a taste for exploring low-level languages like C and potentially Rust.",
+        "bullets": [
+         "Support order-to-delivery operations within Siemens Global Business Services (GBS) under the MarCom, Sales and Delivery Services (MSD) business line.",
+         "Manage end-to-end order processing, validation, and delivery coordination across internal units and external customers.",
+         "Utilize SAP as the primary enterprise system to track order lifecycles, maintain data accuracy, and ensure compliance with operational workflows."
+        ],
+        "tags": ["CompTIA Security+", "SAP ERP", "Data Integrity", "Python", "Automation", "C Programming"],
+        "cli_title": "Siemens | Order Manager (Global Business Services)"
       }
     ]
 }
