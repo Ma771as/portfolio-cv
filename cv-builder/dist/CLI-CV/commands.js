@@ -354,7 +354,7 @@ const COMMANDS = {
             <br>
         
             <div class="exp-item">
-                <p><strong>2026 - Order Manager | Global Business Services (GBS)</strong></p>
+                <p><strong>2026 - Siemens | Order Manager (Global Business Services)</strong></p>
                 <ul>
                     
                     <li>Support order-to-delivery operations within Siemens Global Business Services (GBS) under the MarCom, Sales and Delivery Services (MSD) business line.</li>
