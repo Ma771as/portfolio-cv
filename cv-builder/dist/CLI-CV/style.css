@@ -56,6 +56,9 @@ body {
     font-family: inherit;
     font-size: 1rem;
     flex-grow: 1;
+    
+    min-width: 0;
+    width: 100%;
 }
 
 .history-item {
@@ -316,4 +319,10 @@ body.theme-dark .ascii-art {
 body.theme-ubuntu .ascii-art {
     color: #e95420;
     font-size: 0.40rem;
+}
+
+@media (max-width: 600px) {
+    .banner-container { flex-direction: column; }
+    .banner-text { flex: 1 1 auto; }
+    .ascii-art { width: 100%; max-width: 380px; }
 }
